@@ -1,5 +1,5 @@
 context:
-  version: "16.5.0"
+  version: "16.5.1"
 
 package:
   name: cypress
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/cypress/-/cypress-${{ version }}.tgz
-  sha256: 475c8f5426e854bb9ffbeb040e532de80e33852a63231564685acf57a32b3838
+  sha256: a1b37582135ad3ccca5e8e1bd40cd07c325b9fe4916c66a818c3f3b20d2aa55e
 
 build:
   number: 0
